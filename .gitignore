@@ -1,0 +1,13 @@
+__pycache__/
+.mypy_cache/
+/analysis-output/
+/.dbpassword
+/slurm-out
+/artifacts
+/corpora/
+/paper-output/
+/.pickle_jar
+/supp.tar.gz
+/data/
+/synth-out/
+/hpo.sqlite3

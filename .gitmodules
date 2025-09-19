@@ -1,0 +1,6 @@
+[submodule "EGG"]
+	path = .EGG
+	url = https://github.com/brendon-boldt/EGG
+[submodule "xferbench"]
+	path = xferbench
+	url = https://github.com/brendon-boldt/xferbench/
